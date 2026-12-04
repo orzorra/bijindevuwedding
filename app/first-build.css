@@ -1422,6 +1422,7 @@ footer>* {
   font-size: .9em;
   white-space: nowrap
 }
+
 .hero .date {
   border: 0;
   border-block: 1px solid #b9858266;
@@ -1429,76 +1430,179 @@ footer>* {
   background: transparent;
   padding: 9px 16px;
 }
-.welcome-screen{
-  position:fixed;
-  z-index:100;
-  inset:0;
-  display:grid;
-  place-items:center;
-  padding:24px;
-  background:linear-gradient(135deg,#fcf9f4f7,#f0e5d8f7),url('/watercolour-romance.png') center/cover;
-  text-align:center;
+
+.welcome-screen {
+  position: fixed;
+  z-index: 100;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+  background: linear-gradient(135deg, #fcf9f4f7, #f0e5d8f7), url('/watercolour-romance.png') center/cover;
+  text-align: center;
+  overscroll-behavior: none;
+  touch-action: none;
 }
-.welcome-card{
-  max-width:520px;
-  padding:58px 42px;
-  background:#faf7f2eF;
-  border:1px solid #b9858266;
-  box-shadow:0 24px 70px #5c1d2426;
+
+.welcome-card {
+  max-width: 520px;
+  padding: 58px 42px;
+  background: #faf7f2eF;
+  border: 1px solid #b9858266;
+  box-shadow: 0 24px 70px #5c1d2426;
 }
-.welcome-card h1{margin:8px 0 14px;color:var(--charcoal);font:clamp(38px,6vw,62px)/1.1 'Playfair Display',serif;font-weight:400}
-.welcome-card p:not(.eyebrow){margin:0 auto 28px;color:#6d665b;max-width:360px}
-.welcome-card button{border:0;border-radius:0;padding:13px 23px;background:var(--charcoal);color:#fff;cursor:pointer;font-size:11px;font-weight:600;letter-spacing:.16em;text-transform:uppercase}
-.welcome-card button span{margin-left:8px;color:var(--rose-gold)}
-@media(max-width:720px){.welcome-card{padding:46px 24px}.welcome-card h1{font-size:36px}.welcome-card button{width:100%}}
+
+.welcome-card h1 {
+  margin: 8px 0 14px;
+  color: var(--charcoal);
+  font: clamp(38px, 6vw, 62px)/1.1 'Playfair Display', serif;
+  font-weight: 400
+}
+
+.welcome-card p:not(.eyebrow) {
+  margin: 0 auto 28px;
+  color: #6d665b;
+  max-width: 360px
+}
+
+.welcome-card button {
+  border: 0;
+  border-radius: 0;
+  padding: 13px 23px;
+  background: var(--charcoal);
+  color: #fff;
+  cursor: pointer;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: .16em;
+  text-transform: uppercase
+}
+
+.welcome-card button span {
+  margin-left: 8px;
+  color: var(--rose-gold)
+}
+
+@media(max-width:720px) {
+  .welcome-card {
+    padding: 46px 24px
+  }
+
+  .welcome-card h1 {
+    font-size: 36px
+  }
+
+  .welcome-card button {
+    width: 100%
+  }
+}
 
 /* Refined welcome screen composition. */
-.welcome-screen{
-  display:flex;
-  align-items:center;
-  justify-content:flex-start;
-  overflow:hidden;
-  text-align:left;
-  background:#fcf9f4;
+.welcome-screen {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  overflow: hidden;
+  text-align: left;
+  background: #fcf9f4;
 }
-.welcome-screen::before{
-  content:'';
-  position:absolute;
-  z-index:0;
-  top:0;
-  right:0;
-  bottom:0;
-  width:min(58vw,760px);
-  background-image:linear-gradient(to right,#fcf9f4 0%,transparent 24%,transparent 78%,#fcf9f4 100%),linear-gradient(to top,#fcf9f4 0%,transparent 28%),url('/watercolour-romance.png');
-  background-position:center,right center,right center;
-  background-size:100% 100%,100% 100%,cover;
-  background-repeat:no-repeat;
-  opacity:.65;
-  mix-blend-mode:multiply;
-  -webkit-mask-image:linear-gradient(to right,transparent 0%,#000 42%,#000 88%,transparent 100%);
-  mask-image:linear-gradient(to right,transparent 0%,#000 42%,#000 88%,transparent 100%);
+
+.welcome-screen::before {
+  content: '';
+  position: absolute;
+  z-index: 0;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  width: min(58vw, 760px);
+  background-image: linear-gradient(to right, #fcf9f4 0%, transparent 24%, transparent 78%, #fcf9f4 100%), linear-gradient(to top, #fcf9f4 0%, transparent 28%), url('/watercolour-romance.png');
+  background-position: center, right center, right center;
+  background-size: 100% 100%, 100% 100%, cover;
+  background-repeat: no-repeat;
+  opacity: .65;
+  mix-blend-mode: multiply;
+  -webkit-mask-image: linear-gradient(to right, transparent 0%, #000 42%, #000 88%, transparent 100%);
+  mask-image: linear-gradient(to right, transparent 0%, #000 42%, #000 88%, transparent 100%);
 }
-.welcome-card{
-  z-index:1;
-  max-width:430px;
-  margin-left:clamp(8vw,14vw,220px);
-  padding:34px 0;
-  background:transparent;
-  border:0;
-  box-shadow:none;
+
+.welcome-card {
+  z-index: 1;
+  max-width: 430px;
+  margin-left: clamp(8vw, 14vw, 220px);
+  padding: 34px 0;
+  background: transparent;
+  border: 0;
+  box-shadow: none;
 }
-.welcome-card .eyebrow{font-size:10px;letter-spacing:.28em}
-.welcome-card h1{font-size:clamp(38px,5vw,52px);line-height:1.12;letter-spacing:-.025em}
-.welcome-card p:not(.eyebrow){font-size:14px;line-height:1.8;margin-bottom:24px}
-.welcome-card button{padding:12px 20px;font-size:10px;border-radius:6px}
-.welcome-card button span{display:none}
-@media(max-width:720px){
-  .welcome-screen{align-items:flex-start;justify-content:center;padding-top:18vh;text-align:center}
-  .welcome-screen::before{top:auto;width:100%;height:48vh;opacity:.9;background-image:linear-gradient(to right,#fcf9f4 0%,transparent 20%,transparent 80%,#fcf9f4 100%),linear-gradient(to top,#fcf9f4 0%,transparent 30%),url('/watercolour-romance.png');background-size:100% 100%,100% 100%,auto 100%;background-position:center,center,center bottom;background-repeat:no-repeat;mix-blend-mode:multiply;filter:saturate(.72) sepia(.08);-webkit-mask-image:radial-gradient(ellipse at center bottom,#000 10%,#0008 50%,transparent 90%);mask-image:radial-gradient(ellipse at center bottom,#000 10%,#0008 50%,transparent 90%)}
-  .welcome-card{max-width:340px;margin-left:0;padding:24px 0}
-  .welcome-card h1{font-size:35px}
-  .welcome-card p:not(.eyebrow){font-size:13px;line-height:1.65}
-  .welcome-card button{width:auto;padding-inline:20px}
+
+.welcome-card .eyebrow {
+  font-size: 10px;
+  letter-spacing: .28em
+}
+
+.welcome-card h1 {
+  font-size: clamp(38px, 5vw, 52px);
+  line-height: 1.12;
+  letter-spacing: -.025em
+}
+
+.welcome-card p:not(.eyebrow) {
+  font-size: 14px;
+  line-height: 1.8;
+  margin-bottom: 24px
+}
+
+.welcome-card button {
+  padding: 12px 20px;
+  font-size: 10px
+}
+
+.welcome-card button span {
+  display: none
+}
+
+@media(max-width:720px) {
+  .welcome-screen {
+    align-items: flex-start;
+    justify-content: center;
+    padding-top: 18vh;
+    text-align: center
+  }
+
+  .welcome-screen::before {
+    top: auto;
+    width: 100%;
+    height: 48vh;
+    opacity: .9;
+    background-image: linear-gradient(to right, #fcf9f4 0%, transparent 20%, transparent 80%, #fcf9f4 100%), linear-gradient(to top, #fcf9f4 0%, transparent 30%), url('/watercolour-romance.png');
+    background-size: 100% 100%, 100% 100%, auto 100%;
+    background-position: center, center, center bottom;
+    background-repeat: no-repeat;
+    mix-blend-mode: multiply;
+    filter: saturate(.72) sepia(.08);
+    -webkit-mask-image: radial-gradient(ellipse at center bottom, #000 10%, #0008 50%, transparent 90%);
+    mask-image: radial-gradient(ellipse at center bottom, #000 10%, #0008 50%, transparent 90%)
+  }
+
+  .welcome-card {
+    max-width: 340px;
+    margin-left: 0;
+    padding: 24px 0
+  }
+
+  .welcome-card h1 {
+    font-size: 35px
+  }
+
+  .welcome-card p:not(.eyebrow) {
+    font-size: 13px;
+    line-height: 1.65
+  }
+
+  .welcome-card button {
+    width: auto;
+    padding-inline: 20px
+  }
 }
 
 /* Watercolour Romance artwork on the hero's right side. */
@@ -1524,6 +1628,7 @@ footer>* {
 }
 
 @media(max-width:720px) {
+
   html,
   body {
     width: 100%;
@@ -2198,3 +2303,116 @@ footer {
 footer strong {
   color: var(--charcoal)
 }
+
+/* RSVP panel */
+.rsvp-section{padding-top:90px;padding-bottom:110px;background:#f6f3ee}
+.rsvp-card{position:relative;display:grid;grid-template-columns:minmax(220px,.78fr) minmax(0,1.22fr);max-width:1040px;margin:auto;overflow:hidden;background:linear-gradient(135deg,#211c18,#30251f);box-shadow:0 24px 70px #5c1d2430;border:1px solid #b6a07c55}
+.rsvp-card:before{content:'';position:absolute;inset:18px;border:1px solid #b6a07c44;pointer-events:none;z-index:1}
+.rsvp-art{position:relative;min-height:640px;background:linear-gradient(180deg,#eee2d2 0%,#d6c2ae 100%);overflow:hidden}
+.rsvp-art:after{content:'B  &  D';position:absolute;left:28px;bottom:24px;color:#5d403766;font:16px 'Playfair Display',serif;letter-spacing:.18em}
+.rsvp-art img{position:absolute;bottom:-2%;left:-24%;width:145%;height:92%;object-fit:contain;object-position:center bottom;filter:saturate(.82) sepia(.08)}
+.rsvp-content{position:relative;z-index:2;padding:62px 64px;color:#e8dfd3}
+.rsvp-content h2{margin:0 0 12px;color:#f1e7dc;font:400 clamp(34px,4vw,52px)/1.1 'Playfair Display',serif;letter-spacing:-.035em}
+.rsvp-intro{max-width:440px;margin:0 0 30px;color:#b8aa9c;font:16px/1.8 'Playfair Display',serif}
+.rsvp-form{display:grid;gap:17px}
+.rsvp-form label,.rsvp-form legend{color:#d8c3a4;font-size:10px;font-weight:600;letter-spacing:.15em;text-transform:uppercase}
+.rsvp-form input:not([type=radio]),.rsvp-form select,.rsvp-form textarea{display:block;width:100%;margin-top:7px;padding:12px 0;border:0;border-bottom:1px solid #b6a07c66;border-radius:0;outline:0;background:transparent;color:#f1e7dc;font:15px/1.5 'Plus Jakarta Sans',sans-serif}
+.rsvp-form input::placeholder,.rsvp-form textarea::placeholder{color:#a99888}
+.rsvp-form select{appearance:none;background-image:linear-gradient(45deg,transparent 50%,#b6a07c 50%),linear-gradient(135deg,#b6a07c 50%,transparent 50%);background-position:calc(100% - 7px) 55%,100% 55%;background-size:5px 5px,5px 5px;background-repeat:no-repeat}
+.rsvp-form select option{background:#211c18;color:#f1e7dc}
+.rsvp-form textarea{resize:vertical}
+.rsvp-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.rsvp-form fieldset{display:grid;grid-template-columns:1fr 1fr;gap:12px 24px;margin:0;padding:0;border:0}
+.rsvp-form fieldset legend{grid-column:1 / -1;margin-bottom:2px}
+.rsvp-form fieldset label{display:flex;align-items:center;gap:8px;color:#b8aa9c;font-size:11px;font-weight:400;letter-spacing:.02em;text-transform:none}
+.rsvp-form input[type=radio]{width:17px;height:17px;margin:0;accent-color:#b6a07c}
+.rsvp-submit{justify-self:start;margin-top:8px;padding:13px 21px;border:1px solid #b6a07c88;border-radius:0;background:#b6a07c;color:#211c18;cursor:pointer;font-size:10px;font-weight:700;letter-spacing:.18em;text-transform:uppercase}.rsvp-submit span{margin-left:14px;font-size:16px}
+.rsvp-note{color:#a99888;font-size:10px;letter-spacing:.04em}
+@media(max-width:720px){.rsvp-section{padding:70px 18px 85px}.rsvp-card{display:block}.rsvp-art{min-height:290px}.rsvp-art img{left:4%;width:92%;height:112%}.rsvp-content{padding:46px 30px 52px}.rsvp-card:before{inset:12px}.rsvp-grid{grid-template-columns:1fr;gap:17px}.rsvp-form fieldset{flex-wrap:wrap;gap:14px}}
+
+/* UPI blessings card */
+.gifts-section{padding-top:20px;padding-bottom:90px;background:#fcf9f4}
+.gift-card{display:grid;grid-template-columns:1fr 220px;align-items:center;gap:55px;max-width:920px;margin:auto;padding:48px 58px;background:#faf7f2;border:1px solid #c5a05966;box-shadow:0 18px 45px #5c1d2412}
+.gift-card h2{margin:0 0 12px;color:#93474d;font:400 clamp(32px,4vw,48px)/1.1 'Playfair Display',serif}
+.gift-card p:not(.eyebrow){max-width:510px;color:#6d665b;font:17px/1.8 'Playfair Display',serif}
+.gift-caption{margin-top:16px!important;color:#927650!important;font:600 10px/1.5 'Plus Jakarta Sans',sans-serif!important;letter-spacing:.13em;text-transform:uppercase}
+.upi-card{display:grid;justify-items:center;gap:13px;padding:17px;background:#fff;border:1px solid #c5a05966;box-shadow:0 10px 25px #5c1d2414}
+.upi-card img{display:block;width:185px;height:185px;object-fit:contain}
+.upi-card span{color:#93474d;font-size:10px;letter-spacing:.08em;text-align:center;text-transform:uppercase}
+.payment-methods{display:flex;align-items:center;gap:9px;margin-top:20px}
+.payment-pill{display:inline-flex;align-items:center;justify-content:center;min-width:58px;height:29px;padding:0 10px;border:1px solid #d8c5aa;border-radius:999px;background:#fff;color:#5d4037;font-size:10px;font-weight:700;letter-spacing:.02em}
+.payment-logo{display:block;width:auto;max-width:76px;height:18px;object-fit:contain}.upi-logo{max-width:58px;height:21px}
+.gift-form{display:grid;gap:14px;max-width:430px;margin-top:28px}.gift-form label{color:#927650;font-size:10px;font-weight:700;letter-spacing:.13em;text-transform:uppercase}.gift-form select,.gift-form input{display:block;width:100%;margin-top:7px;padding:11px 0;border:0;border-bottom:1px solid #c5a05988;background:transparent;color:#5d4037;font:14px 'Plus Jakarta Sans',sans-serif;outline:0}.gift-form select{appearance:none;background-image:linear-gradient(45deg,transparent 50%,#927650 50%),linear-gradient(135deg,#927650 50%,transparent 50%);background-position:calc(100% - 7px) 55%,100% 55%;background-size:5px 5px,5px 5px;background-repeat:no-repeat}.gift-form select option{background:#faf7f2;color:#5d4037}.gift-details{display:grid;gap:12px;padding-top:4px}.gift-details input[type=file]{padding:9px 0;color:#6d665b;font-size:12px}.gift-details small{color:#927650;font-size:10px;letter-spacing:.04em}
+.gift-form fieldset{margin:0;padding:0;border:0}.gift-form legend{margin-bottom:10px;color:#927650;font-size:10px;font-weight:700;letter-spacing:.13em;text-transform:uppercase}.gift-choice{display:flex;flex-wrap:wrap;gap:9px}.gift-pill{padding:10px 15px;border:1px solid #c5a05988;border-radius:999px;background:#fff;color:#6d665b;cursor:pointer;font-size:11px;font-weight:600;letter-spacing:.02em}.gift-pill.active{border-color:#93474d;background:#93474d;color:#fff}.gift-submit{justify-self:start;margin-top:5px;padding:12px 17px;border:0;background:#93474d;color:#fff;cursor:pointer;font-size:10px;font-weight:700;letter-spacing:.13em;text-transform:uppercase}.gift-submit span{margin-left:12px;font-size:15px}
+.rsvp-gift-fields{margin-top:4px!important;padding:15px 16px 16px!important;border:1px solid #b6a07c55!important;background:#2a211c}.rsvp-gift-fields legend{margin-bottom:13px}.rsvp-gift-fields .gift-choice{grid-column:1 / -1}.rsvp-gift-details{padding-top:0}.rsvp-gift-details input[type=file]{padding:9px 0;color:#b8aa9c;font-size:12px}.rsvp-gift-details small{color:#b8aa9c;font-size:10px;letter-spacing:.04em}
+.rsvp-gift-details .gift-qr-note{display:grid;gap:7px;padding:13px 15px;border-left:3px solid #c5a059;background:#fff;color:#5d4037;font-size:11px;line-height:1.6;letter-spacing:.01em;box-shadow:0 7px 18px #0002}.rsvp-gift-details .gift-qr-note em{color:#93474d;font:italic 14px/1.4 'Playfair Display',serif}.rsvp-gift-fields .gift-pill{min-width:145px;padding:12px 17px;border-radius:4px;border-color:#b6a07c88;background:#211c18;color:#d8c3a4;box-shadow:inset 0 0 0 1px #b6a07c12}.rsvp-gift-fields .gift-pill:hover,.rsvp-gift-fields .gift-pill.active{border-color:#d4b77f;background:#b6a07c;color:#211c18}
+.rsvp-form{grid-template-columns:1fr 1fr;column-gap:26px;row-gap:12px}.rsvp-span-2{grid-column:1 / -1}.rsvp-content{padding:52px 56px}.rsvp-art{min-height:560px}.rsvp-intro{margin-bottom:22px}.rsvp-form input:not([type=radio]),.rsvp-form select,.rsvp-form textarea{padding:9px 0}.rsvp-submit{margin-top:3px}
+.rsvp-submit:disabled{cursor:wait;opacity:.8}.rsvp-spinner{display:inline-block;width:12px;height:12px;margin-right:9px;border:2px solid #ffffff66;border-top-color:#fff;border-radius:50%;vertical-align:-2px;animation:rsvp-spin .7s linear infinite}@keyframes rsvp-spin{to{transform:rotate(360deg)}}.rsvp-toast{margin-top:14px;padding:11px 14px;border:1px solid #b6a07c66;background:#211c18;color:#f1e7dc;font-size:11px;line-height:1.5}
+@media(max-width:720px){.rsvp-form{grid-template-columns:1fr;column-gap:0}.rsvp-span-2{grid-column:auto}.rsvp-content{padding:40px 28px 46px}.rsvp-art{min-height:290px}}
+.payment-mark{display:inline-grid;place-items:center;width:17px;height:17px;margin-right:5px;border-radius:50%;font:700 10px/1 Arial,sans-serif;font-style:normal}
+.gpay-pill{color:#1769e0}.upi-pill{color:#6b3fa0}.phonepe-pill{color:#5f259f}
+.g-mark{color:#4285f4;background:#f1f5ff}.upi-mark{color:#6b3fa0;background:#f1eaff;font-size:9px}.phonepe-mark{color:#fff;background:#5f259f}
+@media(max-width:720px){.gifts-section{padding:20px 18px 70px}.gift-card{grid-template-columns:1fr;gap:26px;padding:34px 28px;text-align:center}.gift-card p:not(.eyebrow){margin-left:auto;margin-right:auto}.upi-card{width:220px;margin:auto}}
+
+.rsvp-submit-icon{display:inline-block;width:13px;height:13px;margin-left:10px;vertical-align:-2px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+
+.invitation-ganesha{display:block;width:82px;height:auto;margin:0 auto 12px;object-fit:contain}
+@media(max-width:720px){.invitation-ganesha{width:60px;margin-bottom:8px}}
+
+@media (hover:hover){
+  .venue{transition:transform .35s ease,box-shadow .35s ease}
+  .venue:hover{transform:translateY(-7px);box-shadow:0 18px 34px #5c1d2424,0 2px 8px #c5a05933}
+  .venue-image{background-size:100%;transition:background-size .55s ease}
+  .venue:hover .venue-image{background-size:110%}
+  .venue-body a{transition:color .25s ease,letter-spacing .25s ease}
+  .venue-body a:hover{color:#7e3740;letter-spacing:.13em}
+  .venue:hover .map-icon{transform:translateY(-2px) scale(1.08)}
+}
+.venue-body a:focus-visible{outline:2px solid #c5a059;outline-offset:5px;border-radius:3px}
+.map-icon{transition:transform .25s ease}
+@media(prefers-reduced-motion:reduce){.venue,.venue-image,.venue-body a,.map-icon{transition:none!important}}
+
+.venue-image h3{display:table;max-width:100%;padding:5px 10px;background:#2c211bd9;color:#fffdf7;text-shadow:0 1px 4px #1b110dcc;line-height:1.25}
+
+.wedding-rings-ornament{position:absolute;z-index:3;left:50%;bottom:13px;width:min(84%,760px);height:auto;transform:translateX(-50%);pointer-events:none;overflow:visible}
+.welcome-screen .wedding-rings-ornament{bottom:-76px;width:min(76%,1120px);height:auto;opacity:.96;filter:none;object-fit:contain}
+@media(max-width:720px){.welcome-screen .wedding-rings-ornament{bottom:-60px;width:88%}}
+
+#venues{position:relative;z-index:0;padding-bottom:32px}
+#venues + .invitation{position:relative;z-index:1;margin:48px auto 0}
+@media(max-width:720px){#venues{padding-bottom:24px}#venues + .invitation{margin-top:30px}}
+
+/* Ganesha temple footer artwork: blend the misty image into the invitation palette while keeping the copy legible. */
+.wedding-footer{position:relative;isolation:isolate;min-height:clamp(380px,42vw,620px);padding:0!important;overflow:hidden;background:#4b2f25;color:#fff7e9;border-top:0;display:grid;place-items:center;text-align:left}
+.wedding-footer::before{content:'';position:absolute;inset:0;z-index:-1;background:#4b2f25}
+.wedding-footer::after{content:'';position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,#fcf9f4 0%,#fcf9f400 19%,#fcf9f400 82%,#fcf9f4 100%);pointer-events:none}
+.footer-image{position:absolute;inset:0;z-index:0;overflow:hidden}
+.footer-image img{display:block;width:100%;height:100%;object-fit:fill;filter:saturate(.82) sepia(.08) contrast(.96);opacity:.92}
+.footer-content{position:relative;z-index:2;width:min(520px,calc(100% - 48px));margin-left:clamp(24px,11vw,170px);padding:34px 0 34px 28px;display:grid;justify-items:start;gap:7px;text-shadow:0 1px 10px #fff8e8}
+.footer-content::before,.footer-content::after{content:'';position:absolute;top:50%;width:min(16vw,160px);height:1px;background:linear-gradient(90deg,transparent,#ead3a2aa)}
+.footer-content::before{display:none}
+.footer-content::after{left:calc(100% + 22px);transform:scaleX(-1)}
+.footer-om{color:#b17d32;font:28px/1 'Playfair Display',serif}
+.wedding-footer strong{color:#5a3328;font:400 clamp(32px,5vw,50px)/1.1 'Playfair Display',serif;letter-spacing:.01em}
+.wedding-footer p{margin:0;color:#6b4434;font:italic 17px/1.5 'Playfair Display',serif}
+.wedding-footer small{margin-top:12px;color:#6b4434e6;font-size:10px;letter-spacing:.16em;text-transform:uppercase}
+@media(max-width:720px){.wedding-footer{min-height:320px;text-align:center}.footer-image img{object-fit:fill}.footer-content{width:auto;margin:0 24px;padding:0 0 0 0;border-left:0;justify-items:center}.footer-content::before,.footer-content::after{display:none}.wedding-footer p{font-size:14px}.wedding-footer small{font-size:8px;letter-spacing:.1em}}
+
+/* Seamless devotional landscape finale. The artwork keeps its native proportions and fades into the ivory page. */
+.temple-footer{position:relative;isolation:isolate;width:100%;height:clamp(600px,50vw,750px);min-height:0;padding:0!important;overflow:hidden;background:var(--bg);border:0!important}
+.temple-footer picture{position:absolute!important;inset:0;z-index:0;display:block;overflow:hidden}
+.temple-footer img{position:absolute;left:0;bottom:0;display:block;width:100%;height:auto;max-width:none;object-fit:contain}
+.temple-footer-copy{position:absolute;top:clamp(42px,7vw,92px);left:50%;z-index:2;width:min(760px,calc(100% - 40px));transform:translateX(-50%);color:#6f4936;text-align:center;text-shadow:0 1px 8px #fff8e8aa;pointer-events:none}
+.temple-footer-copy p{margin:0}
+.temple-footer-copy p:first-child{margin-bottom:12px;color:#a06b32;font:600 clamp(17px,2vw,25px)/1.3 'Noto Serif Malayalam','Playfair Display',serif;letter-spacing:.04em}
+.temple-footer-copy p:last-child{font:400 clamp(14px,1.5vw,19px)/1.8 'Noto Serif Malayalam','Playfair Display',serif}
+.temple-footer::before,.temple-footer::after{content:'';position:absolute;right:0;left:0;z-index:1;pointer-events:none}
+.temple-footer::before{top:0;height:34%;background:linear-gradient(to bottom,var(--bg) 0%,rgba(252,249,244,.94) 22%,rgba(252,249,244,.56) 58%,rgba(252,249,244,0) 100%)}
+.temple-footer::after{bottom:0;height:8%;background:linear-gradient(to top,rgba(252,249,244,.24) 0%,rgba(252,249,244,0) 100%)}
+@media(max-width:720px){.temple-footer{height:clamp(560px,177.7vw,760px)}.temple-footer::before{height:25%}.temple-footer::after{height:7%}}
+@media(max-width:720px){.temple-footer-copy{top:clamp(32px,8vw,56px);width:calc(100% - 28px)}.temple-footer-copy p:first-child{margin-bottom:8px;font-size:16px}.temple-footer-copy p:last-child{font-size:13px;line-height:1.65}.temple-footer-desktop-break{display:none}}
+@media(prefers-reduced-motion:reduce){.petals{display:none}}
+
+/* Soft, slow petal drift across the invitation. */
+@keyframes fall-smooth{0%{transform:translate3d(0,-55px,0) rotate(-12deg);opacity:0}12%{opacity:.68}50%{transform:translate3d(var(--sway),52vh,0) rotate(185deg);opacity:.68}88%{opacity:.54}100%{transform:translate3d(calc(var(--sway) * -1),110vh,0) rotate(360deg);opacity:0}}
+.petal{animation-name:fall-smooth;animation-timing-function:linear;animation-iteration-count:infinite}
